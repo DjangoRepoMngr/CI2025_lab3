@@ -100,8 +100,6 @@ For each configuration:
    - Runtime
    - **Relative error** = (algorithm cost − baseline cost)
 
-All runs are collected into a `pandas` DataFrame and then aggregated to compute average error and time per algorithm, size and negative/positive case.
-
 ---
 
 ## Results and comparison
@@ -143,3 +141,7 @@ The experiments produced a table of results (stored in a `pandas` DataFrame) whe
 - **Hill Climbing** is able to produce feasible paths in all scenarios, including with negative edges, but:
   - it is **not optimal**, and the cost gap with respect to the baseline increases with problem size;
   - on large graphs it is also **slower** than the classical shortest-path algorithms.
+
+
+### Acknowledgements / Ethical Note
+I used AI models to help me reason about design decisions, code structure, documentation formatting and to optimize some parts of my implementation. Some ideas were mine, some AI suggested improvements, but the final design choices and implementation were decided by me.
