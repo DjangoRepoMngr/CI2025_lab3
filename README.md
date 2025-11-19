@@ -1,4 +1,4 @@
-# CI2025_lab3 – Shortest Path with Classical Search and Hill Climbing
+# CI2025_lab3
 
 ## Repository structure
 
